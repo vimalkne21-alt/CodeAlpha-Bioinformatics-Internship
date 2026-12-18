@@ -1,0 +1,9 @@
+biopython>=1.83
+reportlab>=4.1.0
+pypdf>=4.0.0
+requests>=2.31.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+pandas>=2.2.0
+numpy>=1.26.0
+pillow>=10.0.0

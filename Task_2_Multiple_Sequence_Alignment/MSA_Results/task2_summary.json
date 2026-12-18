@@ -1,0 +1,199 @@
+{
+  "tool": "MUSCLE v3.8.31",
+  "num_sequences": 6,
+  "alignment_length": 155,
+  "identical_count": 23,
+  "identical_positions": [
+    [
+      16,
+      "W"
+    ],
+    [
+      17,
+      "G"
+    ],
+    [
+      18,
+      "K"
+    ],
+    [
+      19,
+      "V"
+    ],
+    [
+      27,
+      "G"
+    ],
+    [
+      29,
+      "E"
+    ],
+    [
+      31,
+      "L"
+    ],
+    [
+      33,
+      "R"
+    ],
+    [
+      39,
+      "P"
+    ],
+    [
+      41,
+      "T"
+    ],
+    [
+      45,
+      "F"
+    ],
+    [
+      48,
+      "F"
+    ],
+    [
+      51,
+      "L"
+    ],
+    [
+      66,
+      "H"
+    ],
+    [
+      67,
+      "G"
+    ],
+    [
+      70,
+      "V"
+    ],
+    [
+      91,
+      "L"
+    ],
+    [
+      95,
+      "H"
+    ],
+    [
+      98,
+      "K"
+    ],
+    [
+      117,
+      "L"
+    ],
+    [
+      125,
+      "F"
+    ],
+    [
+      135,
+      "K"
+    ],
+    [
+      148,
+      "Y"
+    ]
+  ],
+  "strongly_conserved_count": 29,
+  "weakly_conserved_count": 17,
+  "gap_columns_count": 16,
+  "labels": [
+    "MYG_HUMAN",
+    "HBA_HUMAN",
+    "HBB_CHICK",
+    "HBB1_MOUSE",
+    "HBB_HUMAN",
+    "HBB_BOVIN"
+  ],
+  "pid_matrix": [
+    [
+      100.0,
+      25.32,
+      24.52,
+      27.1,
+      23.87,
+      22.73
+    ],
+    [
+      25.32,
+      100.0,
+      38.26,
+      41.61,
+      42.28,
+      41.89
+    ],
+    [
+      24.52,
+      38.26,
+      100.0,
+      65.31,
+      69.39,
+      62.59
+    ],
+    [
+      27.1,
+      41.61,
+      65.31,
+      100.0,
+      80.27,
+      72.79
+    ],
+    [
+      23.87,
+      42.28,
+      69.39,
+      80.27,
+      100.0,
+      82.99
+    ],
+    [
+      22.73,
+      41.89,
+      62.59,
+      72.79,
+      82.99,
+      100.0
+    ]
+  ],
+  "sequences": [
+    {
+      "id": "sp|P02144|MYG_HUMAN",
+      "short_id": "MYG_HUMAN",
+      "ungapped_length": 154,
+      "gaps": 1
+    },
+    {
+      "id": "sp|P69905|HBA_HUMAN",
+      "short_id": "HBA_HUMAN",
+      "ungapped_length": 142,
+      "gaps": 13
+    },
+    {
+      "id": "sp|P02112|HBB_CHICK",
+      "short_id": "HBB_CHICK",
+      "ungapped_length": 147,
+      "gaps": 8
+    },
+    {
+      "id": "sp|P02088|HBB1_MOUSE",
+      "short_id": "HBB1_MOUSE",
+      "ungapped_length": 147,
+      "gaps": 8
+    },
+    {
+      "id": "sp|P68871|HBB_HUMAN",
+      "short_id": "HBB_HUMAN",
+      "ungapped_length": 147,
+      "gaps": 8
+    },
+    {
+      "id": "sp|P02070|HBB_BOVIN",
+      "short_id": "HBB_BOVIN",
+      "ungapped_length": 145,
+      "gaps": 10
+    }
+  ]
+}

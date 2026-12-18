@@ -1,0 +1,7 @@
+1. Sayers EW, et al. (2024). Database resources of the National Center for Biotechnology Information. <i>Nucleic Acids Research</i>, 52(D1): D33–D43. https://doi.org/10.1093/nar/gkad1044 | https://www.ncbi.nlm.nih.gov/
+2. The UniProt Consortium (2023). UniProt: the Universal Protein Knowledgebase in 2023. <i>Nucleic Acids Research</i>, 51(D1): D523–D531. https://doi.org/10.1093/nar/gkac1052 | https://www.uniprot.org/
+3. Burley SK, et al. (2023). RCSB Protein Data Bank (RCSB.org): delivery of experimentally-determined PDB structures alongside one million computed structure models. <i>Nucleic Acids Research</i>, 51(D1): D488–D508. https://doi.org/10.1093/nar/gkac1077 | https://www.rcsb.org/
+4. Varadi M, et al. (2024). AlphaFold Protein Structure Database in 2024: providing structure coverage for over 214 million protein sequences. <i>Nucleic Acids Research</i>, 52(D1): D368–D375. https://alphafold.ebi.ac.uk/
+5. Shaanan B. (1983). Structure of human oxyhaemoglobin at 2.1 Å resolution. <i>Journal of Molecular Biology</i>, 171(1): 31–59. (PDB ID: 1HHO) https://www.rcsb.org/structure/1HHO
+6. Altschul SF, et al. (1990). Basic local alignment search tool. <i>Journal of Molecular Biology</i>, 215(3): 403–410. https://blast.ncbi.nlm.nih.gov/
+7. Sievers F, et al. (2011). Fast, scalable generation of high-quality protein multiple sequence alignments using Clustal Omega. <i>Molecular Systems Biology</i>, 7: 539. https://www.ebi.ac.uk/jdispatcher/msa/clustalo

@@ -1,0 +1,282 @@
+BLASTP 2.17.0+
+
+
+Reference: Stephen F. Altschul, Thomas L. Madden, Alejandro A.
+Schaffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J.
+Lipman (1997), "Gapped BLAST and PSI-BLAST: a new generation of
+protein database search programs", Nucleic Acids Res. 25:3389-3402.
+
+
+Reference for composition-based statistics: Alejandro A. Schaffer,
+L. Aravind, Thomas L. Madden, Sergei Shavirin, John L. Spouge, Yuri
+I. Wolf, Eugene V. Koonin, and Stephen F. Altschul (2001),
+"Improving the accuracy of PSI-BLAST protein database searches with
+composition-based statistics and other refinements", Nucleic Acids
+Res. 29:2994-3005.
+
+
+
+Database: Non-redundant UniProtKB/SwissProt sequences
+           488,044 sequences; 186,244,593 total letters
+
+
+
+Query= NP_000509.1 hemoglobin subunit beta [Homo sapiens]
+
+Length=147
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+P68871.2 RecName: Full=Hemoglobin subunit beta; AltName: Full=Bet...  301     6e-106
+P02024.2 RecName: Full=Hemoglobin subunit beta; AltName: Full=Bet...  300     2e-105
+P02025.1 RecName: Full=Hemoglobin subunit beta; AltName: Full=Bet...  294     3e-103
+P02032.1 RecName: Full=Hemoglobin subunit beta; AltName: Full=Bet...  291     2e-102
+P19885.2 RecName: Full=Hemoglobin subunit beta; AltName: Full=Bet...  291     4e-102
+Q6WN22.3 RecName: Full=Hemoglobin subunit beta; AltName: Full=Bet...  290     2e-101
+P68232.2 RecName: Full=Hemoglobin subunit beta; AltName: Full=Bet...  289     3e-101
+P68222.2 RecName: Full=Hemoglobin subunit beta; AltName: Full=Bet...  289     3e-101
+Q6WN27.3 RecName: Full=Hemoglobin subunit beta; AltName: Full=Bet...  289     3e-101
+Q6WN25.3 RecName: Full=Hemoglobin subunit beta; AltName: Full=Bet...  289     3e-101
+P02028.1 RecName: Full=Hemoglobin subunit beta; AltName: Full=Bet...  289     3e-101
+Q6WN28.3 RecName: Full=Hemoglobin subunit beta; AltName: Full=Bet...  288     6e-101
+P67821.3 RecName: Full=Hemoglobin subunit beta; AltName: Full=Bet...  288     1e-100
+Q6WN21.3 RecName: Full=Hemoglobin subunit beta; AltName: Full=Bet...  287     1e-100
+Q9TSP1.2 RecName: Full=Hemoglobin subunit beta; AltName: Full=Bet...  286     5e-100
+
+
+>P68871.2 RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; 
+AltName: Full=Hemoglobin beta chain; Contains: RecName: 
+Full=LVV-hemorphin-7; Contains: RecName: Full=Spinorphin [Homo 
+sapiens]
+ P68872.2 RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; 
+AltName: Full=Hemoglobin beta chain [Pan paniscus]
+ P68873.2 RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; 
+AltName: Full=Hemoglobin beta chain [Pan troglodytes]
+Length=147
+
+ Score = 301 bits (770),  Expect = 6e-106, Method: Compositional matrix adjust.
+ Identities = 147/147 (100%), Positives = 147/147 (100%), Gaps = 0/147 (0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK
+Sbjct  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+
+
+>P02024.2 RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; 
+AltName: Full=Hemoglobin beta chain [Gorilla gorilla gorilla]
+Length=147
+
+ Score = 300 bits (767),  Expect = 2e-105, Method: Compositional matrix adjust.
+ Identities = 146/147 (99%), Positives = 147/147 (100%), Gaps = 0/147 (0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK
+Sbjct  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENF+LLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFKLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+
+
+>P02025.1 RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; 
+AltName: Full=Hemoglobin beta chain [Hylobates lar]
+Length=146
+
+ Score = 294 bits (752),  Expect = 3e-103, Method: Compositional matrix adjust.
+ Identities = 144/146 (99%), Positives = 144/146 (99%), Gaps = 0/146 (0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFAQLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPQVQAAYQKVVAGVANALAHKYH  146
+
+
+>P02032.1 RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; 
+AltName: Full=Hemoglobin beta chain [Semnopithecus entellus]
+Length=146
+
+ Score = 291 bits (746),  Expect = 2e-102, Method: Compositional matrix adjust.
+ Identities = 142/146 (97%), Positives = 144/146 (99%), Gaps = 0/146 (0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHLTPEEK+AVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLS+PDAVMGNPKV
+Sbjct  1    VHLTPEEKAAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSSPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFAQLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPQVQAAYQKVVAGVANALAHKYH  146
+
+
+>P19885.2 RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; 
+AltName: Full=Hemoglobin beta chain [Colobus polykomos]
+Length=147
+
+ Score = 291 bits (745),  Expect = 4e-102, Method: Compositional matrix adjust.
+ Identities = 141/147 (96%), Positives = 145/147 (99%), Gaps = 0/147 (0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTP+EK+AVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLS+PDAVMGNPK
+Sbjct  1    MVHLTPDEKAAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSSPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFA LSELHCDKLHVDPENF+LLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFAQLSELHCDKLHVDPENFKLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPQVQAAYQKVVAGVANALAHKYH  147
+
+
+>Q6WN22.3 RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; 
+AltName: Full=Hemoglobin beta chain [Ateles paniscus]
+Length=147
+
+ Score = 290 bits (741),  Expect = 2e-101, Method: Compositional matrix adjust.
+ Identities = 141/147 (96%), Positives = 143/147 (97%), Gaps = 0/147 (0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT EEKSAVT LWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLS+PDAVMGNPK
+Sbjct  1    MVHLTGEEKSAVTTLWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSSPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFAQLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP +QAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPQLQAAYQKVVAGVANALAHKYH  147
+
+
+>P68232.2 RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; 
+AltName: Full=Hemoglobin beta chain [Ateles geoffroyi]
+ P68234.2 RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; 
+AltName: Full=Hemoglobin beta chain [Ateles belzebuth]
+Length=147
+
+ Score = 289 bits (740),  Expect = 3e-101, Method: Compositional matrix adjust.
+ Identities = 141/147 (96%), Positives = 143/147 (97%), Gaps = 0/147 (0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT EEK+AVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVM NPK
+Sbjct  1    MVHLTGEEKAAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMSNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFAQLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP +QAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPQLQAAYQKVVAGVANALAHKYH  147
+
+
+>P68222.2 RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; 
+AltName: Full=Hemoglobin beta chain [Macaca fuscata fuscata]
+ P68223.2 RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; 
+AltName: Full=Hemoglobin beta chain [Macaca fascicularis]
+ P68224.2 RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; 
+AltName: Full=Hemoglobin beta chain [Macaca arctoides]
+ P68225.2 RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; 
+AltName: Full=Hemoglobin beta chain [Macaca nemestrina]
+Length=147
+
+ Score = 289 bits (739),  Expect = 3e-101, Method: Compositional matrix adjust.
+ Identities = 140/147 (95%), Positives = 143/147 (97%), Gaps = 0/147 (0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTPEEK+AVT LWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLS+PDAVMGNPK
+Sbjct  1    MVHLTPEEKNAVTTLWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSSPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGL HLDNLKGTFA LSELHCDKLHVDPENF+LLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLNHLDNLKGTFAQLSELHCDKLHVDPENFKLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPQVQAAYQKVVAGVANALAHKYH  147
+
+
+>Q6WN27.3 RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; 
+AltName: Full=Hemoglobin beta chain [Pithecia pithecia]
+Length=147
+
+ Score = 289 bits (739),  Expect = 3e-101, Method: Compositional matrix adjust.
+ Identities = 141/147 (96%), Positives = 143/147 (97%), Gaps = 0/147 (0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT EEK+AVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLS+PDAVM NPK
+Sbjct  1    MVHLTGEEKAAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSSPDAVMNNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFAQLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPQVQAAYQKVVAGVANALAHKYH  147
+
+
+>Q6WN25.3 RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; 
+AltName: Full=Hemoglobin beta chain [Lagothrix lagotricha]
+Length=147
+
+ Score = 289 bits (739),  Expect = 3e-101, Method: Compositional matrix adjust.
+ Identities = 141/147 (96%), Positives = 143/147 (97%), Gaps = 0/147 (0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT EEK+AVTALWGKVNVDEVGGEALGRLLVVYPWTQRFF+SFGDLSTPDAVM NPK
+Sbjct  1    MVHLTGEEKAAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFDSFGDLSTPDAVMSNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFAQLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPQVQAAYQKVVAGVANALAHKYH  147
+
+
+
+Lambda      K        H        a         alpha
+   0.320    0.137    0.422    0.792     4.96 
+
+Gapped
+Lambda      K        H        a         alpha    sigma
+   0.267   0.0410    0.140     1.90     42.6     43.6 
+
+Effective search space used: 5514989089
+
+
+  Database: Non-redundant UniProtKB/SwissProt sequences
+    Posted date:  Dec 8, 2026  7:02 AM
+  Number of letters in database: 186,244,593
+  Number of sequences in database:  488,044
+
+
+
+Matrix: BLOSUM62
+Gap Penalties: Existence: 11, Extension: 1
+Neighboring words threshold: 11
+Window for multiple hits: 40

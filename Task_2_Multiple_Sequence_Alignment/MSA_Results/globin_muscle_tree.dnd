@@ -1,0 +1,22 @@
+(
+(
+(
+sp|P02070|HBB_BOVIN Hemoglobin subunit beta OS=Bos taurus OX=9913 GN=HBB PE=1 SV=1:0.129927
+,
+sp|P68871|HBB_HUMAN Hemoglobin subunit beta OS=Homo sapiens OX=9606 GN=HBB PE=1 SV=2:0.0487839
+):0.0808484
+,
+sp|P02088|HBB1_MOUSE Hemoglobin subunit beta-1 OS=Mus musculus OX=10090 GN=Hbb-b1 PE=1 SV=2:0.105889
+):0.0213218
+,
+(
+(
+sp|P69905|HBA_HUMAN Hemoglobin subunit alpha OS=Homo sapiens OX=9606 GN=HBA1 PE=1 SV=2:0.437321
+,
+sp|P02144|MYG_HUMAN Myoglobin OS=Homo sapiens OX=9606 GN=MB PE=1 SV=2:1.33805
+):0.328328
+,
+sp|P02112|HBB_CHICK Hemoglobin subunit beta OS=Gallus gallus OX=9031 GN=HBB PE=1 SV=2:0.273835
+):0.0213218
+)
+;
